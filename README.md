@@ -1,13 +1,12 @@
 # Centinela
 
-Página de descarga e instaladores de **Centinela**, la computadora de a bordo de
-la alianza Sigma Grindset para EVE Online (Windows y Linux).
+Página de descarga e instaladores de **Centinela**, una computadora de a bordo
+para EVE Online (Windows y Linux).
 
 - Página: https://slam000.github.io/centinela/
 - Descargas: [Releases](https://github.com/slam000/centinela/releases/latest)
 
-Uso exclusivo para miembros de Sigma Grindset (ver [LICENSE](LICENSE)). La app
-queda bloqueada para personajes de fuera de la alianza.
+Uso gratuito para cualquier piloto (ver [LICENSE](LICENSE)).
 
 Centinela no está afiliada ni respaldada por Fenris Creations (antes CCP Games).
 
